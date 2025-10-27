@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darčekové poukážky</title>
+  <link rel="stylesheet" href="styles/body.css">
+  <link rel="stylesheet" href="styles/header.css">
+  <link rel="stylesheet" href="styles/main-hero.css">
+  <link rel="stylesheet" href="styles/description.css">
+  <link rel="stylesheet" href="styles/gallery.css">
+  <link rel="stylesheet" href="styles/contact.css">
+  <link rel="stylesheet" href="styles/footer.css">
+  <link rel="stylesheet" href="styles/mobile.css">
+  <link rel="stylesheet" href="styles/hamburger-container.css">
+  <link rel="stylesheet" href="styles/fade.css">
+  <link rel="stylesheet" href="styles/gift-card.css">
+  <link rel="stylesheet" href="styles/about-us.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="hamburger-container">
+    <a href="index.html#home" onclick="changeHamburger()">domov</a>
+    <a href="index.html#about" onclick="changeHamburger()">o nás</a>
+    <a href="index.html#contact" onclick="changeHamburger()">kontakt</a>
+    <a href="aframe-miska.html">A-frame Miška</a>
+    <a>rezervácia</a>
+    <a href="gift-card.html">Darčeková poukážka</a>
+    <a class="circle display-none" href="//www.instagram.com/aframe_miska/" style="width: 60px; height: 60px; z-index: 9; margin-top: 100px;">
+      <img src="insta-icon.svg" style="width: 40px;">
+    </a>
+  </div>
+  <header>
+    <a href="index.html#home">domov</a>
+    <a href="index.html#about">o nás</a>
+    <a href="index.html#contact">kontakt</a>
+    <a href="aframe-miska.html">A-frame Miška</a>
+    <a href="gift-card.html">Darčeková poukážka</a>
+    <a>rezervácia</a>
+    
+    <a class="circle display-none displayx" href="//www.instagram.com/aframe_miska/" style="width: 40px; height: 40px; z-index: 9;">
+      <img src="insta-icon.svg" style="width: 25px;">
+    </a>
+    <div class="hamburger-icon display-none" onclick="changeHamburger()">
+      <div class="first"></div>
+      <div class="middle"></div>
+      <div class="second"></div>
+    </div>
+  </header>
+  <main>
+    <div class="gift-card-container">
+      <div class="center-container">
+        <h3>DARČEKOVÁ poukážka</h3>
+        <div class="line" style="background-color: white;"></div>
+        <p>Ponúkame DARČEKOVÉ POUKÁŽKY. Môžete si vybrať, či si kúpite darčekovú poukážku A-FRAME MIŠKA v ľubovoľnej sume alebo návštevou chaty! Napíšte nám e-mail a my ju upravíme podľa vašich predstáv! Darčekové poukážky sú k dispozícii v digitálnej aj tlačenej forme. <br><br>
+        Darčekové poukážky sú v hodnote: <strong>100€, 150€, 200€.</strong></p>
+        <img src="mockup-gift-card-aframe-miska.png" alt="">
+        <p style="font-size: 10px;">**Ak do rezervácie s darčekovou kartou zostáva menej ako 14 dní, dátum nie je možné zmeniť<br>
+        **Darčekové poukážky fungujú formou odpočitateľného kódu z objednávky.</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="footer-container">
+      <a class="circle" href="//www.instagram.com/aframe_miska/" style="width: 40px; height: 40px;">
+      <img src="insta-icon.svg" style="width: 25px;">
+      </a>
+      <p class="regular-text" style="font-size: 10px; margin: 0;">© 2025 by Mates Digital Studio</p>
+    </div>
+  </footer>
+  <script>
+    function changeHamburger(){
+      const hamburger = document.querySelector('.hamburger-icon');
+      hamburger.classList.toggle("active");
+      const menu = document.querySelector('.hamburger-container');
+      menu.classList.toggle('active');
+      const displayx = document.querySelector('.displayx');
+      displayx.classList.toggle('active');
+    };
+
+    const sections = document.querySelectorAll('section');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, {
+      threshold: 0.1
+    });
+
+    sections.forEach(section => {
+      observer.observe(section);
+    });
+
+  </script>
+</body>
+</html>

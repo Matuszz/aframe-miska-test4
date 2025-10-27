@@ -1,0 +1,14 @@
+body{
+  margin: 0px;
+  font-family: Roboto;
+  background-color: #212121;
+}
+button{
+  font-family: Roboto;
+}
+html {
+  scroll-behavior: smooth;
+}
+.display-none{
+  display: none !important;
+}

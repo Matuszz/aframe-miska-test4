@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A-Frame Miška</title>
+  <link rel="stylesheet" href="styles/body.css">
+  <link rel="stylesheet" href="styles/header.css">
+  <link rel="stylesheet" href="styles/main-hero.css">
+  <link rel="stylesheet" href="styles/description.css">
+  <link rel="stylesheet" href="styles/gallery.css">
+  <link rel="stylesheet" href="styles/contact.css">
+  <link rel="stylesheet" href="styles/footer.css">
+  <link rel="stylesheet" href="styles/mobile.css">
+  <link rel="stylesheet" href="styles/hamburger-container.css">
+  <link rel="stylesheet" href="styles/fade.css">
+  <link rel="stylesheet" href="styles/about-us.css">
+  <link rel="stylesheet" href="styles/aframe-miska.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="hamburger-container">
+    <a href="index.html#home" onclick="changeHamburger()">domov</a>
+    <a href="index.html#about" onclick="changeHamburger()">o nás</a>
+    <a href="index.html#contact" onclick="changeHamburger()">kontakt</a>
+    <a href="aframe-miska.html">A-frame Miška</a>
+    <a>rezervácia</a>
+    <a href="gift-card.html">Darčeková poukážka</a>
+    <a class="circle display-none" href="//www.instagram.com/aframe_miska/" style="width: 60px; height: 60px; z-index: 9; margin-top: 100px;">
+      <img src="insta-icon.svg" style="width: 40px;">
+    </a>
+  </div>
+  <header>
+    <a href="index.html#home">domov</a>
+    <a href="index.html#about">o nás</a>
+    <a href="index.html#contact">kontakt</a>
+    <a href="aframe-miska.html">A-frame Miška</a>
+    <a href="gift-card.html">Darčeková poukážka</a>
+    <a>rezervácia</a>
+    
+    <a class="circle display-none displayx" href="//www.instagram.com/aframe_miska/" style="width: 40px; height: 40px; z-index: 9;">
+      <img src="insta-icon.svg" style="width: 25px;">
+    </a>
+    <div class="hamburger-icon display-none" onclick="changeHamburger()">
+      <div class="first"></div>
+      <div class="middle"></div>
+      <div class="second"></div>
+    </div>
+  </header>
+  <main class="two-containers">
+    <div class="image-container">
+      <h1 class="main-heading heading-mobile" style="position: absolute; top: 100px; right: 100px; margin: 0; line-height: 100px; text-align: right;">A-Frame<br>Miška</h1>
+    </div>
+    <div class="text-container">
+      <h3>kde budete spať</h3>
+      <div class="bedrooms-containers">
+        <div class="bedroom-div">
+          <img src="gallery/img-38.jpg" style="height: 100px; width: 150px;">
+          <h5>Obývačka</h5>
+          <p>1 rozkladáci gauč</p>
+        </div>
+        <div class="bedroom-div">
+          <img src="gallery/img-46.jpg" style="height: 100px; width: 150px;">
+          <h5>Spálňa</h5>
+          <p>1 manželská posteľ</p>
+        </div>
+      </div>
+      <h3>Čo toto miesto ponúka</h3>
+      <div class="grid-icons">
+        <div class="icon-container">
+          <img src="icons/1.png" alt="">
+          <p>Výhľad na mesto</p>
+        </div>
+        <div class="icon-container">
+          <img src="icons/2.png" alt="">
+          <p>Kuchyňa</p>
+        </div>
+        <div class="icon-container">
+          <img src="icons/3.png" alt="">
+          <p>Kupeľňa</p>
+        </div>
+        <div class="icon-container">
+          <img src="icons/4.png" alt="">
+          <p>Bezplatné parkovacie miesto</p>
+        </div>
+        <div class="icon-container">
+          <img src="icons/5.png" alt="">
+          <p>Zber ovocia počas sezóny</p>
+        </div>
+        <div class="icon-container">
+          <img src="icons/6.png" alt="">
+          <p>Krb</p>
+        </div>
+        <div class="icon-container">
+          <img src="icons/7.png" alt="">
+          <p>Klíma a podlahové kúrenie</p>
+        </div>
+        <div class="icon-container">
+          <img src="icons/8.png" alt="">
+          <p>Teplá voda</p>
+        </div>
+      </div>
+      <h3>Kde budete</h3>
+      <p style="margin-bottom: 20px;">Nana, Nové Zámky, Slovensko</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m21!1m12!1m3!1d1030623.743712058!2d18.092873935284107!3d48.42261586109826!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m6!3e0!4m0!4m3!3m2!1d47.819569!2d18.650769!5e0!3m2!1ssk!2ssk!4v1761403117070!5m2!1ssk!2ssk" width="500px" height="300px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    
+  </main>
+  <footer>
+    <div class="footer-container">
+      <a class="circle" href="//www.instagram.com/aframe_miska/" style="width: 40px; height: 40px;">
+      <img src="insta-icon.svg" style="width: 25px;">
+      </a>
+      <p class="regular-text" style="font-size: 10px; margin: 0;">© 2025 by Mates Digital Studio</p>
+    </div>
+  </footer>
+  <script>
+    function changeHamburger(){
+      const hamburger = document.querySelector('.hamburger-icon');
+      hamburger.classList.toggle("active");
+      const menu = document.querySelector('.hamburger-container');
+      menu.classList.toggle('active');
+      const displayx = document.querySelector('.displayx');
+      displayx.classList.toggle('active');
+    };
+
+    const sections = document.querySelectorAll('section');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, {
+      threshold: 0.1
+    });
+
+    sections.forEach(section => {
+      observer.observe(section);
+    });
+
+  </script>
+</body>
+</html>

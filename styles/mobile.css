@@ -1,0 +1,124 @@
+@media (max-width: 768px){
+  .main-heading{
+    font-size: 50px;
+    margin-top: 300px;
+  }
+  .second-main-heading{
+    font-size: 20px;
+  }
+  .grid-gallery{
+    grid-template-columns: 1fr;
+    width: 90%;
+  }
+  .row{
+    grid-template-columns: 1fr 2fr;
+  }
+  .reverse{
+    grid-template-columns: 2fr 1fr;
+  }
+  .gallery{
+    height: 1600px;
+  }
+  .grid-gallery img{
+    height: 200px;
+    width: 100%;
+  }
+  header a{
+    display: none;
+  }
+  .contact-container-text{
+    width: 350px;
+    height: 60vh;
+  }
+  .contact-container-text h3{
+    font-size: 30px;
+  }
+  .contact-container-text h4{
+    font-size: 20px;
+  }
+  .footer-container a{
+    display: none;
+  }
+  header{
+    gap: 70%;
+  }
+  .display-none{
+    display: flex !important;
+  }
+  .white-container{
+    width: 400px;
+  }
+  .hero{
+    gap: 200px;
+  }
+  .regular-text{
+    width: 300px;
+  }
+  .center-container p{
+    width: 300px;
+  }
+  .center-container img{
+    width: 300px !important;
+    height: 300px !important;
+  }
+  .gift-card-container{
+    height: 120vh !important;
+  }
+  .two-containers{
+    flex-direction: column !important;
+  }
+  iframe{
+    width: 400px;
+    height: 200px;
+  }
+  .text-container{
+    width: 100vw !important;
+    padding: 0 !important;
+    justify-content: center;
+    align-items: center;
+    height: 110vh !important;
+    padding: 0 !important;
+  }
+  .image-container{
+    width: 100vw !important;
+    height: 50vh !important;
+  }
+  .grid-icons{
+    grid-template-columns: 1fr !important;
+  }
+  .heading-mobile{
+    line-height: 60px !important;
+    left: 50px !important;
+    text-align: left !important;
+    font-size: 50px !important;
+  }
+}
+
+@media (max-width: 1224px) {
+  .row{
+    grid-template-columns: 1fr 2fr;
+  }
+  .reverse{
+    grid-template-columns: 2fr 1fr;
+  }
+  .gallery{
+    height: 1600px;
+  }
+  .grid-gallery img{
+    height: 200px;
+    width: 100%;
+  }
+  .grid-gallery{
+    grid-template-columns: 1fr;
+    width: 90%;
+  }
+  .heading-mobile{
+    font-size: 70px;
+  }
+  iframe{
+    width: 90%;
+  }
+  .text-container{
+    padding-left: 5vw;
+  }
+}

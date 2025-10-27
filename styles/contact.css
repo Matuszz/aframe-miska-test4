@@ -1,0 +1,33 @@
+.contact-container{
+  background-image: url("../forest-background.avif");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contact-container-text{
+  height: 75vh;
+  width: 600px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 50px;
+}
+.contact-container-text h3,h4{
+  font-weight: 300;
+  margin: 0;
+}
+.contact-container-text h3{
+  font-size: 50px;
+}
+.contact-container-text h4{
+  color: #2f2e2e;
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  font-size: 30px;
+}

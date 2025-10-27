@@ -1,0 +1,23 @@
+.about-us-container{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(../black-wood-background.avif);
+  background-size: cover;
+  background-repeat: repeat;
+  background-position: center;
+}
+.about-us-regular-text{
+  color: black;
+  width: 500px;
+  text-align: center;
+  font-weight: 300;
+}
+
+@media (max-width: 768px) {
+  .about-us-regular-text{
+    width: 300px;
+    font-size: 12px;
+  }
+}

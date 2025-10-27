@@ -1,0 +1,55 @@
+header{
+  background-color: #2f2e2e;
+  height: 64px;
+  width: 100%;
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  z-index: 999;
+}
+header a{
+  text-transform: uppercase;
+  color: white;
+  cursor: pointer;
+  transition: all 0.5s ease;
+  font-weight: 200;
+  text-decoration: none;
+}
+header a:hover{
+  color: #948f8e;
+}
+.first, .middle, .second{
+  height: 2px;
+  width: 34px;
+  background-color: white;
+  transform-origin: left center;
+}
+.hamburger-icon{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  z-index: 20;
+}
+.middle{
+  opacity: 1;
+  transition: all 0.3s ease;
+}
+.first, .second{
+  transition: all 0.5s ease;
+}
+.hamburger-icon.active .middle{
+  opacity: 0;
+}
+.hamburger-icon.active .first{
+  transform: rotate(45deg);
+}
+.hamburger-icon.active .second{
+  transform: rotate(-45deg);
+}
